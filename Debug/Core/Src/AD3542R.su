@@ -1,0 +1,8 @@
+../Core/Src/AD3542R.c:19:6:AD3542R_Write	24	static
+../Core/Src/AD3542R.c:26:9:AD3542R_Read	32	static
+../Core/Src/AD3542R.c:35:6:AD3542R_Init	8	static
+../Core/Src/AD3542R.c:59:6:AD3542R_ReadConfig	16	static
+../Core/Src/AD3542R.c:83:6:AD3542_set_DAC_16bit	24	static
+../Core/Src/AD3542R.c:104:6:AD3542R_WriteDAC	24	static
+../Core/Src/AD3542R.c:123:6:AD3542R_SetDAC0	16	static
+../Core/Src/AD3542R.c:127:6:AD3542R_SetDAC1	16	static
